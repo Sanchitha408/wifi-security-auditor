@@ -1,0 +1,6 @@
+*.class
+*.swp
+*.swo
+*~
+.DS_Store
+docs/*.txt
